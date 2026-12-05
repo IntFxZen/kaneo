@@ -27,7 +27,7 @@ const notes = [
   },
   {
     title: "Mobile apps",
-    body: "The iPhone and iPad app is free for Kaneo Cloud accounts. Using it with a self-hosted server is a one-time $9.99 unlock per person.",
+    body: "The iPhone and iPad app is free for Kaneo Cloud accounts and for connecting to self-hosted servers.",
     link: { label: "Get it on the App Store", href: appStoreUrl },
   },
   {
